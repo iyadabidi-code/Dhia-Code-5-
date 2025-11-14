@@ -1,0 +1,72 @@
+<!-- index.html --><!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+<link rel="icon" href="dhia1.png" type="image/png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تحميل Dhia Code 5</title>
+  <style>
+    body { font-family: sans-serif; background:#f5f5f5; margin:0; padding:10px; }
+    .container { max-width:1000px; margin:auto; background:white; padding:20px; border-radius:12px; box-sizing:border-box; }
+    h1 { margin-top:0; font-size:2em; }
+    a.download { display:inline-block; padding:10px 20px; background:#0078ff; color:white; border-radius:8px; text-decoration:none; }
+    a.download:hover { opacity:0.85; }
+    nav a { margin-left:10px; cursor:pointer; font-size:1em; }
+    textarea { width:100%; height:300px; padding:10px; margin-top:10px; font-family: monospace; font-size:1em; box-sizing:border-box; }
+    img { max-width:100%; height:auto; border-radius:8px; }/* Responsive adjustments */
+@media (max-width: 768px) {
+  .container { padding:15px; }
+  h1 { font-size:1.5em; }
+  nav a { display:block; margin:5px 0; }
+}
+@media (max-width: 480px) {
+  h1 { font-size:1.3em; }
+  textarea { height:200px; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a onclick="showPage('home')">الرئيسية</a>
+      <a onclick="showPage('images')">صور</a>
+      <a onclick="showPage('instructions')">تعليمات</a>
+      <a onclick="showPage('code')">كتابة أكواد</a>
+    </nav><section id="home">
+  <h1>تحميل Dhia Code 5</h1>
+  <img src="Dhia.png" alt="Dhia Code 5" style="margin-top:10px;" />
+  <p>هنا تقدر تحمل النسخة الرسمية من Dhia Code 5.</p>
+  <a class="download" href="DhiaCode5.apk">تحميل الآن</a>
+</section>
+
+<section id="images" style="display:none;">
+  <h1>صور Dhia Code 5</h1>
+  <p>هذه صفحة صور.html داخل نفس الموقع.</p>
+  <img src="image1.png" alt="صورة 1" />
+  <img src="image2.png" alt="صورة 2" style="margin-top:10px;" />
+</section>
+
+<section id="instructions" style="display:none;">
+  <h1>تعليمات Dhia Code 5</h1>
+  <p>هنا تجد كل التعليمات لاستخدام Dhia Code 5 بشكل صحيح.</p>
+  <ul>
+    <li>تأكد من تحميل الملف الكامل.</li>
+    <li>افتح البرنامج باستخدام البرنامج المناسب.</li>
+    <li>اتبع التعليمات داخل البرنامج.</li>
+  </ul>
+</section>
+
+<section id="code" style="display:none;">
+  <h1>كتابة أكواد</h1>
+  <p>اكتب أكوادك هنا لتجربتها.</p>
+  <textarea placeholder="اكتب كودك هنا..."></textarea>
+</section>
+
+  </div>  <script>
+    function showPage(page) {
+      const sections = ['home', 'images', 'instructions', 'code'];
+      sections.forEach(id => document.getElementById(id).style.display = 'none');
+      document.getElementById(page).style.display = 'block';
+    }
+  </script></body>
+</html><!-- END OF index.html -->
